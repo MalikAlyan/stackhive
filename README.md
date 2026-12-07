@@ -2,7 +2,7 @@
 
 A full-stack **developer Q&A platform**, similar to a focused Stack Overflow. People ask questions, post answers with Markdown and syntax-highlighted code, vote, earn reputation and badges, and moderators keep the community tidy.
 
-**Live demo:** https://stackhive.vercel.app
+**Live demo:** https://stackhive-beta.vercel.app
 
 | Account | Login | Password |
 |---|---|---|
